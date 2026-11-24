@@ -8,7 +8,7 @@
 | PHP 8.1 or later, with the OpenSSL extension | Web Push keys, signing and encryption |
 | HTTPS | Browsers only allow service workers and push on secure origins |
 | The site at the root of its domain | The service worker is registered with scope `/` |
-| WP-Cron running every minute | Game alerts and bet slip reminders. The hourly and daily jobs manage with ordinary WP-Cron |
+| WP-Cron running every minute | Live event alerts and selection list reminders. The hourly and daily jobs manage with ordinary WP-Cron |
 | A working `wp_mail()` transport | The newsletter and its confirmation |
 | WooCommerce | Optional. Adds order updates and product emails |
 

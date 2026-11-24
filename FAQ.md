@@ -26,7 +26,7 @@ Only once the site has been added to the Home Screen, which is Apple's rule for 
 
 ## How often will people be notified?
 
-Grouped alerts go out at most once an hour, at most `daily_cap` times a day (3 by default), and not during quiet hours (21:00 to 08:00 by default). Game alerts and order updates are immediate and are not counted.
+Grouped alerts go out at most once an hour, at most `daily_cap` times a day (3 by default), and not during quiet hours (21:00 to 08:00 by default). Live event alerts and order updates are immediate and are not counted.
 
 ## What counts as an "update" to a story?
 
@@ -44,9 +44,9 @@ Push: the panel's "Turn off and delete my subscription", the "Stop alerts" actio
 
 Not yet. There is no campaign composer, send queue or bounce handling. Another plugin can push a one-off message to readers who opted in to its own alert with `Ace_Nudge_Dispatch::broadcast()`. See [[Developer-Guide]] and [[Shared-List-Design]].
 
-## What are the game and bet slip features?
+## What are the live event and selection list features?
 
-Optional integrations. A site with a companion fixtures plugin can let readers follow a game for kick-off, score and full-time alerts. A site where readers build a bet slip can offer an opt-in reminder before the first event and opt-in price alerts. Neither does anything unless the site supplies the data, and *NUDGE* never places a bet or mentions potential returns. See [[Developer-Guide]].
+Optional integrations. A site that supplies scheduled live events can let readers follow one for alerts at its start, on each score change and at its end. A site where visitors build a list of selections (a saved list, basket or watch list) can offer an opt-in reminder before the first item starts and opt-in price alerts. Neither does anything unless the site supplies the data. See [[Hooks-and-Browser-API]].
 
 ## Does it need WooCommerce?
 
