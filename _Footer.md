@@ -1,0 +1,1 @@
+Copyright (C) 2026 Shane Rounce. Ace NUDGE is free software, licensed under the [GNU General Public License, version 2 or later](https://github.com/AceMedia/Ace-Nudge/blob/main/LICENSE). It comes with no warranty.
