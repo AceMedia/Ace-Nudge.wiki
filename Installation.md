@@ -44,7 +44,7 @@ The plugin does nothing until it is given a mode, so it is safe to activate on a
 
 2. Open **Ace NUDGE** in the admin menu. The first line shows the mode. The four tables are created on the first request after activation.
 3. On the Settings tab choose the post types to notify about, the daily cap, quiet hours, an age limit if the site needs one, and whether to offer the newsletter. See [[Configuration]].
-4. Tell NUDGE where the bell goes, if you want one:
+4. Tell *NUDGE* where the bell goes, if you want one:
 
    ```php
    add_filter( 'ace_nudge_bell_selector', fn() => '.site-header .search-toggle' );

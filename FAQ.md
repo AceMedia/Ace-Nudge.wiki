@@ -46,7 +46,7 @@ Not yet. There is no campaign composer, send queue or bounce handling. Another p
 
 ## What are the game and bet slip features?
 
-Optional integrations. A site with a companion fixtures plugin can let readers follow a game for kick-off, score and full-time alerts. A site where readers build a bet slip can offer an opt-in reminder before the first event and opt-in price alerts. Neither does anything unless the site supplies the data, and NUDGE never places a bet or mentions potential returns. See [[Developer-Guide]].
+Optional integrations. A site with a companion fixtures plugin can let readers follow a game for kick-off, score and full-time alerts. A site where readers build a bet slip can offer an opt-in reminder before the first event and opt-in price alerts. Neither does anything unless the site supplies the data, and *NUDGE* never places a bet or mentions potential returns. See [[Developer-Guide]].
 
 ## Does it need WooCommerce?
 

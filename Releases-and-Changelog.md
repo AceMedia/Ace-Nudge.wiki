@@ -4,7 +4,7 @@ Each release has an installable zip on the [Releases page](https://github.com/Ac
 
 Versions follow the plugin header. The project is pre-1.0, so minor versions may change behaviour.
 
-All notable changes to Ace NUDGE. Each released version has its own section, headed with the bare version number, because the release workflow takes its notes from the section with that exact heading. Dates are the dates of the commits that set each version.
+All notable changes to Ace *NUDGE*. Each released version has its own section, headed with the bare version number, because the release workflow takes its notes from the section with that exact heading. Dates are the dates of the commits that set each version.
 
 ## 0.7.2
 

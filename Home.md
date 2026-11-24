@@ -1,4 +1,4 @@
-# Ace NUDGE
+# Ace *NUDGE*
 
 [![Release](https://img.shields.io/badge/release-0.7.2-2271b1)](https://github.com/AceMedia/Ace-Nudge/releases/latest)
 [![PHP](https://img.shields.io/badge/PHP-8.1%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
@@ -62,7 +62,7 @@ The full steps are on [[Installation]].
 - [[REST-API]]: routes, parameters and responses
 - [[Hooks-and-Browser-API]]: filters, the action, constants, `window.aceNudge.api`
 - [[Developer-Guide]]: extending through filters, with examples, plus the optional fixtures and bet slip integrations
-- [[Shared-List-Design]]: a proposal for using NUDGE as the mailing list for other plugins
+- [[Shared-List-Design]]: a proposal for using *NUDGE* as the mailing list for other plugins
 
 ### The project
 
