@@ -1,10 +1,17 @@
 # Releases and changelog
 
-Each release has an installable zip on the [Releases page](https://github.com/AceMedia/Ace-Nudge/releases). Pushing a tag such as `v0.7.1` runs the release workflow, which builds `ace-nudge-VERSION.zip` and publishes it with that version's section of `CHANGELOG.md` as the release notes. See [[Contributing]] for the release steps.
+Each release has an installable zip on the [Releases page](https://github.com/AceMedia/Ace-Nudge/releases). Pushing a tag such as `v0.7.2` runs the release workflow, which builds `ace-nudge-VERSION.zip` and publishes it with that version's section of `CHANGELOG.md` as the release notes. See [[Contributing]] for the release steps.
 
 Versions follow the plugin header. The project is pre-1.0, so minor versions may change behaviour.
 
 All notable changes to Ace NUDGE. Each released version has its own section, headed with the bare version number, because the release workflow takes its notes from the section with that exact heading. Dates are the dates of the commits that set each version.
+
+## 0.7.2
+
+Released 2026-11-24.
+
+- Fixed: in test mode, back in stock and price drop emails went to real customers. They now follow the same rule as the newsletter, so outside `on` mode they only reach addresses in `ACE_NUDGE_TEST_EMAILS`.
+- Fixed: the confirmation link said "Thanks, you're subscribed" for any token, and a push subscriber's token posted to it logged an email consent. Only a pending email request can now be confirmed. An invalid or expired link shows an error, and an already active subscriber is not logged twice.
 
 ## 0.7.1
 
